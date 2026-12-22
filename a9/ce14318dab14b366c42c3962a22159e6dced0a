@@ -1,0 +1,48 @@
+src/main/acp/acp-dialects/qoder-cn-dialect.test.ts
+  h_6c70a9d0c41e10 6-7,49
+src/main/acp/acp-dialects/qoder-dialect.ts
+  h_6c70a9d0c41e10 1-12
+src/main/acp/launch/acp-launch-registry.ts
+  h_6c70a9d0c41e10 54,228-229
+src/main/bots/bot-session-instructions-each-start.test.ts
+  h_6c70a9d0c41e10 47-48
+src/main/native-chat/agent-model-catalog/listed-model-match.ts
+  h_6c70a9d0c41e10 7,47-53
+src/main/native-chat/conversation-naming/structured-chat-automatic-generation.ts
+  h_6c70a9d0c41e10 27-28
+src/main/qoder-cn/qoder-cn-acp-launch-spec.test.ts
+  h_6c70a9d0c41e10 20,23
+src/main/qoder-cn/qoder-cn-acp-launch-spec.ts
+  h_6c70a9d0c41e10 7,57
+src/main/qoder/qoder-acp-launch-spec.test.ts
+  h_6c70a9d0c41e10 1-107
+src/main/qoder/qoder-acp-launch-spec.ts
+  h_6c70a9d0c41e10 1-68
+src/main/qoder/qoder-model-listing.test.ts
+  h_6c70a9d0c41e10 1-53
+src/main/qoder/qoder-model-listing.ts
+  h_6c70a9d0c41e10 1-48
+src/shared/agent-launch/permissions/agent-chat-permission-support.test.ts
+  h_6c70a9d0c41e10 38-39,60
+src/shared/agent-launch/permissions/agent-chat-permission-support.ts
+  h_6c70a9d0c41e10 59-60,100-101
+src/shared/agent-session/lifecycle/launch/agent-session-setup-commands.ts
+  h_6c70a9d0c41e10 142-147
+src/shared/bots/bot-agents.ts
+  h_6c70a9d0c41e10 33-34
+src/shared/bots/bot-skill-projects.ts
+  h_6c70a9d0c41e10 55-56
+src/shared/native-chat/input/commands/native-chat-agent-profiles.ts
+  h_6c70a9d0c41e10 165-167
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "a9ce14318dab14b366c42c3962a22159e6dced0a",
+  "prompts": {},
+  "humans": {
+    "h_6c70a9d0c41e10": {
+      "author": "liushuli.lsl <liushuli.lsl@ant-intl.com>"
+    }
+  }
+}
